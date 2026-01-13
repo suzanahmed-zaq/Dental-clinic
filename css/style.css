@@ -1,0 +1,978 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    /* height: 8000px; */
+}
+.header{
+    width: 100%;
+    height: 50px;
+    background-color: rgba(66, 165, 245, 0.8);
+    position: relative;
+    position: fixed;
+    top: 0;
+    z-index: 10;
+    border: 1px solid rgb(33, 150, 243);
+}
+.homeicon1{
+    color:white;
+    font-size: 29px;
+    padding-top: 12px;
+    padding-left: 90px;
+    padding-top: -15px;
+}
+[type="text"] {
+    position: relative;
+    width: 190px;
+    height: 30px;
+    background-color: rgb(250, 250, 252);
+    border-radius: 20px;
+    position: absolute;
+    margin-top: 10px;
+    margin-left: 40px;
+    border: 0;
+    padding-left: 35px;
+}
+.searchicon{
+    position: absolute;
+    margin: 17px 50px;
+}
+.header-links{
+    list-style: none;
+    float: right;
+    margin-right: 60px;
+}
+.header-links li{
+    font-size: 19px;
+    margin-right: 25px;
+    margin-top: 15px; 
+    display: inline-block;
+}
+.header-links li a {
+    text-decoration: none;
+    color:white;
+    position: relative;
+    padding-bottom: 7px;
+}
+.header-links li a:after {
+    position: absolute;
+    content: "";
+    width: 0;
+    height: 3px;
+    bottom: 0;
+    left: 0;
+    background-color: rgb(21, 101, 192);
+    opacity: 0;
+}
+
+.header-links li a:hover:after{
+    width: 100%;
+    opacity: 0.8;
+    transition: 0.5s;
+}
+
+.list-dropdown {
+    position: relative;
+    display: inline-block;
+}
+
+.dropdown {
+    position: absolute;
+    width: 165px;
+    padding: 5px;
+    background-color:edf2fb;
+    text-align: center;
+    left: 0;
+    top: 150%;
+    visibility: hidden;
+    opacity: 0;
+    transition: opacity 0.7s;
+    z-index: 40;
+    border: 1px solid rgb(202, 240, 248);
+    border-radius: 10px;
+    margin-bottom: 5px;
+}
+
+.dropdown li a {
+    color: rgb(0, 119, 182);
+    display: block;
+    padding: 7px 0px;
+    text-align: center;
+    margin: 0;
+}
+.list-dropdown:hover .dropdown{
+    visibility: visible;
+    opacity: 1;
+}
+.dropdown li {
+    display: block;
+}
+.main-section{
+    width: 100%;
+    height: 100vh;
+    background-image: url(../image/main-section.jpg);
+    background-size: cover;
+    /* background-position:bottom ; */
+    position: relative;
+}
+.main-overlay{
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0 , 0, 0, 0.6);
+    position: absolute;
+}
+.main-parent{
+    width: 55%;
+    height: 200px;
+    /* background-color: blue; */
+    margin: auto;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50% , -50%);
+    text-align: center;
+}
+.main-tit1{
+    margin-top: 15px;
+    color: white;
+    font-size: 40px;
+    text-transform: uppercase;
+    display: inline;
+}
+.main-tit2{
+    margin-top: 15px;
+    color: rgb(0, 119, 182);
+    display: inline-block;
+    font-size: 40px;
+    text-transform: uppercase;
+}
+.main-prag{
+    color: d3d3d3;
+    text-transform: capitalize;
+    margin-top: 20px;
+    line-height: 20px;
+    word-spacing: 5px;
+    padding: 0 15px;
+}
+.main-btn{
+    width: 150px;
+    height: 40px;
+    margin: 25px 3px;
+    font-size: 20px;
+    border: 0;
+    border-radius: 20px;
+    background-color: rgb(0, 119, 182);
+    color: white;
+}
+.main-btn1{
+   border: 1px solid rgb(0, 119, 182) ;
+   background-color: inherit;
+   color: white;
+}
+.main-btn2:hover{
+    opacity: 0.6;
+}
+.main-btn1:hover{
+    background-color: white;
+    color: rgb(0, 119, 182);
+}
+.our-section{
+    width: 100%;
+    height: 100vh;
+    /* background-color: black; */
+    position: relative;
+}
+.our-main-tit1 ,.OurWork-tit1 , .PatientCare-tit ,.packageMainTit1 ,.teamMainTit1 ,.EducationMainTit{
+    width: 600px;
+    height: 140px;
+    /* background-color: brown; */
+    margin: auto;
+    padding-top: 90px;
+    text-align: center;
+    font-size: 35px;
+}
+.our-line ,.OurWork-line , .PatientCare-line ,.packageMainLine ,.teamMainLine ,.EducationMainLine{
+    width: 100px;
+    height: 3px;
+    background-color: rgb(72, 202, 228);
+    margin: auto;
+    margin-top: 5px;
+}
+.our-container{
+    width: 82%;
+    height:400px;
+    /* background-color:blue; */
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50% , -50%);
+}
+.our-content{
+    width: 310px;
+    height: 250px;
+    border: 1px solid  rgb(0, 119, 182);
+    border-radius: 15px;
+    float: left;
+    margin: 120px 50px 0px 50px;
+    text-align: center;
+    position: relative;
+}
+.div1{
+    margin-left: 60px;
+}
+.our-content i{
+    width: 55px;
+    height: 55px;
+    border-radius: 50%;
+    padding-top: 15px;
+    margin-top: 20px;
+    font-size: 25px;
+    background-color: rgb(66, 165, 245);
+    color: white;
+    opacity: 0.8;
+}
+.our-content-tit1{
+    margin-top: 20px;
+    font-size: 22px;
+    color: rgb(0, 0, 0);
+}
+.our-content-tit2{
+   margin-top: 20px;
+   padding: 5px 5px 25px 5px;
+   text-transform: capitalize;
+   color: rgb(110, 120, 115);
+} 
+.our-content-link{
+    color: rgb(0, 119, 182);
+    text-decoration: none;
+    font-size: 18px;
+}
+.our-content:hover .our-content-tit1{
+    color:rgb(25, 118, 210);
+    transition: 0.5s;
+}
+.our-content:hover .our-content-tit2{
+    color:rgb(0, 0, 0);
+    transition: 0.5s;
+}
+.our-content:hover i{
+    background-color:rgb(25, 118, 210) ;
+    transition: 0.5s;
+}
+.our-content::after{
+    position: absolute;
+    content: "";
+    width: 0;
+    height: 0;
+    top: 0;
+    left: 0;
+    background-color: rgb(187, 222, 251);
+    opacity: 0;
+    z-index: -1;
+}
+.our-content:hover::after{
+    width: 100%;
+    height: 100%;
+    opacity: 0.5;
+    border-radius: 15px;
+    transition: 0.5s;
+}
+.OurWork-section{
+    width: 100%;
+    height: 100vh;
+    background-color: rgb(227, 242, 253);
+}
+.OurWork-tit1{
+    /* background-color: blue; */
+   height: 100px;
+   padding-top: 50px;
+}
+.OurWork-line{
+   margin-top: 5px;
+}
+.ourWork-parent{
+    width: 80%;
+    height: 590px;
+    /* background-color: brown; */
+    margin: auto;
+    margin-top: 30px;
+}
+.Oimage{
+    float: left;
+    margin: 30px 20px 20px 20px;
+    position: relative;
+}
+.Oimage1{
+    margin-left: 123px;
+}
+.OurWork-content{
+    width: 100%;
+    height: 100%;
+    background-color: rgba(21, 101, 192,0.6);
+    top: 0;
+    left: 0;
+    z-index: 1;
+    transition: .1s;
+    text-align: center; 
+    position: absolute;
+    visibility: hidden; 
+}
+.Oimage:hover .OurWork-content{
+    visibility: visible;
+}
+.OurWork-img-tit1{
+    margin-top: 35px;
+    font-size: 33px;
+    color:rgb(227, 242, 253);
+    text-transform: uppercase;
+    visibility: hidden; 
+}
+.OurWork-content:hover .OurWork-img-tit1{
+    visibility: visible;
+}
+.OurWork-img-tit2{
+    margin-top: 25px;
+    color:rgb(202, 240, 248);
+    font-size: 20px;
+    visibility: hidden; 
+}
+.OurWork-content:hover .OurWork-img-tit2{
+    visibility: visible;
+    opacity: 0.9;
+}
+.OurWork-img-icon i{
+    width: 38px;
+    height: 38px;
+    background-color:white;
+    color: rgb(33, 150, 243);
+    border-radius: 50%;
+    padding-top: 8px;
+    font-size: 22px;
+    margin-top: 30px;
+    cursor: pointer;
+    /* visibility: hidden;  */
+}
+.OurWork-content:hover i{
+    visibility: visible;
+}
+.PatientCare-sec{
+    width: 100%;
+    height: 100vh;
+    /* background-color: aquamarine; */
+}
+.PatientCare-tit{
+    font-size: 25px;
+}
+.PatientCare-line{
+    width: 110px;
+}
+.PatientCare-parent{
+    width: 80%;
+    height: 570px;
+    /* background-color: brown; */
+    margin: auto;
+    margin-top: 10px;
+}
+.PatientCare-content{
+    width: 310px;
+    height: 207px;
+    border: 1px solid  rgb(0, 119, 182);
+    border-radius: 15px;
+    float: left;
+    margin-left: 70px;
+    margin-top: 50px;
+    position: relative;
+}
+.PatientCare-content i{
+    padding-left: 15px;
+    margin-top: 25px;
+    font-size: 30px;
+    color: rgb(66, 165, 245);
+    float: left;
+    opacity: 0.7;
+}
+.PatientCare-content:hover i{
+    opacity: 1;
+    transition: 0.7s;
+}
+.PatientCareTit{
+    width: 230px;
+    height: 170px;
+    /* background-color: aqua; */
+    margin: 25px 0 0 60px;
+}
+.PatientCareTit1{
+    word-spacing: 5px;
+    font-size: 25px;
+    /* color: rgb(21, 101, 192); */
+}
+.PatientCare-content:hover .PatientCareTit1{
+    color:rgb(30, 136, 229);
+    transition: 0.7s;
+}
+.PatientCareTit2{
+    margin-top: 20px;
+    color: rgb(169, 169, 169);
+    line-height: 20px;
+}
+.PatientCare-content:hover .PatientCareTit2{
+    color: black;
+    transition: 0.7s;
+}
+.PatientCare-content::after{
+    position: absolute;
+    content: "";
+    width: 0;
+    height: 0;
+    top: 0;
+    left: 0;
+    background-color: rgb(187, 222, 251);
+    opacity: 0;
+    z-index: -1;
+}
+.PatientCare-content:hover::after{
+    width: 100%;
+    height: 100%;
+    opacity: 0.7;
+    border-radius: 15px;
+    transition: 0.7s;
+}
+.chooseUs-sec{
+   width: 100%;
+   height: 100vh;
+   background-color: rgb(227, 242, 253);
+}
+.chooseUs-content{
+    width: 550px;
+    height: 500px;
+    /* background-color: blueviolet; */
+    margin: 110px 0 0 170px;
+    float: left;
+}
+.chooseUsMainTit1{
+    color: rgb(13, 71, 161);
+    font-size: 38px;
+    padding: 20px 20px 0 20px;
+}
+.chooseUsMainLine{
+    width: 85px;
+    height: 3px;
+    background-color: rgb(72, 202, 228);
+    margin-left: 20px;
+    margin-top: 10px;
+}
+.chooseUsTit2{
+    padding: 40px 20px 0 20px;
+   color: rgb(94, 86, 86);
+   line-height: 27px;
+}
+.chooseUsTit3{
+    margin-top: 30px;
+    margin-left: 15px;
+}
+.chooseUsTit3 i{
+    float: left;
+    color: rgb(13, 71, 161);
+    line-height: 60px;
+}
+.chooseUsTit4{
+    color: rgb(169, 169, 169);
+    line-height: 60px;
+    font-size: 18px;
+}
+.chooseUsImg {
+    width: 550px;
+    height: 500px;
+    float: left;
+    margin-top: 130px;
+    padding-left: 230px;
+    /* background-color: bisque; */
+}
+.chooseUsImg1{
+    width: 390px;
+    height: 500px;
+    background-image: url(../image/chooseUs.jpeg);
+    background-size: cover;
+    border-radius: 10px;
+}
+.chooseUsUl{
+    margin-left: 150px;
+    list-style: none;
+}
+.chooseUsLi1{
+    width: 15px;
+    height: 15px;
+    border-radius: 50%;
+    margin: 10px 8px;
+    display: inline-block;
+    border-radius: 50%;
+   background-color: rgb(13, 71, 161);
+}
+.chooseUsLi2{
+    width: 15px;
+    height: 15px;
+    border-radius: 50%;
+    margin: 10px 8px;
+    display: inline-block;
+    border-radius: 50%;
+    background-color: rgb(187, 222, 251);
+}
+.chooseUsLi2:hover{
+    background-color:rgb(13, 71, 161) ;
+}
+.imgSec{
+    width: 100%;
+    height: 400px;
+    background-image: url(../image/sec6.jpeg);
+    background-attachment: fixed;
+    background-size: cover;
+    position: relative;
+}
+.imgSecOverlay{
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0,0.5);
+    top: 0;
+    left: 0;
+    position: absolute;
+}
+.imgSecParent{
+    width: 80%;
+    height: 200px;
+    /* background-color: bisque; */
+    margin: auto;
+    margin-top: 100px;
+}
+.imgSecContent{
+    width: 20%;
+    float: left;
+    text-align: center;
+    padding:70px 0 0 100px ;
+}
+.imgSecContent1{
+   margin-left: 78px;
+}
+.imgSecContent i{
+   font-size: 33px;
+   /* color:  #D2B48C; */
+   color: rgb(66, 165, 245);
+}
+.imgSecContent-tit1{
+    margin-top: 13px;
+    color:rgb(227, 242, 253);
+}
+.imgSecContent-tit2{
+    margin-top: 3px;
+    color:rgb(187, 222, 251);
+}
+.package-sec{
+    width: 100%;
+    height: 100vh;
+    /* background-color: aqua; */
+}
+.packageParent{
+    width: 80%;
+    height: 570px;
+    /* background-color: bisque; */
+    margin: auto;
+}
+.packageContent{
+    width: 25%;
+    height: 390px;
+    border: 1px solid  rgb(0, 119, 182);
+    border-radius: 10px;
+    text-align: center;
+    /* margin: 90px 0 0 57px; */
+    margin-top: 90px;
+    margin-left: 6.5%;
+    float: left; 
+    position: relative;
+}
+.packageContentTit{
+    font-size: 23px;
+    margin: 30px 0 20px 0  ;
+}
+.packageContentCircle{
+    width: 100px;
+    height: 100px;
+    border: 1px solid  rgb(0, 150, 199);
+    background-color: rgb(227, 242, 253) ;
+    border-radius: 50%;
+    margin: auto;
+}
+.packageContent:hover .packageContentCircle{
+    background-color: white;
+    transition: 1s;
+}
+.packageContent:hover .packageContentCircle{
+    border: 1px solid  rgb(0, 119, 182);
+    transition: 1s;
+}
+.packageContent:hover .packageContentTit{
+    color:rgb(30, 136, 229);
+    transition: 1s;
+}
+.packageCircleTit1{
+    margin-top: 18px;
+    font-size: 18px;
+}
+.packageContent:hover .packageCircleTit1{
+   color:rgb(13, 71, 161) ;
+   transition: 1s;
+}
+.packageCircleTit2{
+    color: rgb(13, 71, 161);
+    margin-top: 5px;
+    font-size: 15px;
+}
+.packageContent:hover .packageCircleTit2{
+   color:rgb(0,0,0) ;
+   transition: 1s;
+}
+.packageCircleTit3{
+    font-size: 15px;
+    margin: 25px 0 0 0  ;
+    /* color: rgb(96, 63, 38); */
+}
+.packageCircleBtn{
+    width: 150px;
+    height: 30px;
+    color: rgb(13, 71, 161);
+    background-color: rgb(227, 242, 253) ;
+    margin-top: 25px;
+    border: 1px solid  rgb(0, 119, 182);
+    border-radius: 8px;
+    font-size: 14px;
+    
+}
+.packageCircleBtn:hover{
+    background-color:rgb(66, 165, 245) ;
+    color: white;
+    border: 0;
+    cursor: pointer;
+}
+.packageContent::after{
+    position: absolute;
+    content: "";
+    width: 100%;
+    height: 0;
+    top: 0;
+    left: 0;
+    background-color: rgb(187, 222, 251);
+    opacity: 0;
+    z-index: -1;
+}
+.packageContent:hover::after{
+    width: 100%;
+    height: 100%;
+    opacity: 0.8;
+    border-radius: 10px;
+    transition: 1s;
+}
+.sec8-img1{
+    width: 100%;
+    height: 400px;
+    background-image: url(../image/sec8.jpeg);
+    background-attachment: fixed;
+    background-size: cover;
+    position: relative;
+}
+.sec8Overlay{
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0,0.5);
+    top: 0;
+    left: 0;
+    position: absolute;
+}
+.sec8-content{
+    width: 490px;
+    height: 200px;
+    /* background-color: bisque; */
+    float: left;
+    margin: 120px 40px 0 50px;
+}
+.sec8-content2{
+    margin-left: 240px;
+}
+.sec8-img2 ,.sec8-img3{
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    background-image: url(../image/sec8-img2.jpeg);
+    background-size: cover;
+    float: left;
+    margin: 20px;
+}
+.sec8-img2{
+    background-image: url(../image/sec8-img2.jpeg);
+}
+.sec8-img3{
+    background-image: url(../image/sec8-img3.jpeg);
+}
+.sec8-name{
+    margin: 40px 0 20px 50px;
+    color: rgb(144, 202, 249);
+}
+.sec8-tit1{
+    margin-bottom: 25px;
+    color: rgb(227, 242, 253);
+}
+.sec8-tit2{
+    text-transform: capitalize;
+    margin-left: 20px;
+    line-height: 22px;
+    color: rgb(255, 242, 235);
+}
+.teamSection{
+    width: 100%;
+    height: 100vh;
+    background-color: rgb(227, 242, 253);
+}
+.TeamParent{
+    width: 80%;
+    height: 390px;
+    margin: auto;
+    /* background-color: rgb(196, 242, 255); */
+    margin-top: 95px;
+    z-index: 2;
+}
+.TeamContent{
+    float: left;
+    width: 28%;
+    height: 360px;
+    background-color:rgb(187, 222, 251);
+    text-align: center;
+    padding-top: 14px ;
+    position: relative;
+    border-radius: 10px;
+    z-index: 2;
+}
+.TeamContent2{
+    margin: 0px 8%;
+}
+.TeamContentImg{
+    position: relative;
+    z-index: 2;
+}
+.TeamContentIcon{
+    width: 85%;
+    margin: auto;
+    position: absolute;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    right: 0;
+    background-color: rgba(0, 0, 0, 0.5);
+    position: absolute;
+    visibility: hidden;
+    z-index: 2;
+}
+.TeamContent:hover .TeamContentIcon{
+    visibility: visible;
+    transition: 1s;
+}
+.TeamContentIcon a{
+    display: block;
+    width: 40px;
+    height: 40px;
+    background-color: rgb(45, 143, 203);
+    color: white;
+    margin-left: auto;
+}
+.TeamContentIcon a i{
+    line-height: 40px;
+}
+.TeamContentInfoTit1{
+    color: rgb(13, 71, 161);
+    margin: 20PX 0;
+    position: relative;
+    z-index: 2;
+}
+.TeamContent:hover .TeamContentInfoTit1{
+    color: rgb(66, 165, 245);
+    transition: 1s;
+}
+.TeamContentInfoTit2{
+    color: rgb(25, 118, 210);
+    position: relative;
+    z-index: 2;
+}
+.TeamContent:hover .TeamContentInfoTit2{
+    transition: 1s;
+    color: rgb(13, 71, 161);
+}
+.TeamContent::after{
+    position: absolute;
+    content: "";
+    width: 100%;
+    height: 0;
+    top: 0;
+    left: 0;
+    background-color: rgb(144, 202, 249);
+    opacity: 0;
+    border-radius: 10px;
+    z-index: 1;
+}
+.TeamContent:hover::after{
+    width: 100%;
+    height: 100%;
+    opacity: 0.9;
+    transition: 1s;
+}
+.EducationSac{
+    width: 100%;
+    height: 100vh;
+    /* background-color: aquamarine; */
+}
+.EducationMainTit1{
+    font-size: 35px;
+}
+.EducationParent{
+    width: 80%;
+    height: 600px;
+    /* background-color: antiquewhite; */
+    margin: auto;
+    /* margin-top: 10px; */
+}
+.EducationConten{
+    float: left;
+    width: 30%;
+    height: 510px;
+    border: 1px solid  rgb(0, 119, 182);
+    text-align: center;
+    margin-top: 50px ;
+    border-radius: 10px;
+    position: relative;
+}
+.EducationConten1{
+    margin: 50px 5% 0 5%;
+}
+.EducationImg{
+    width: 70%;
+    height: 270px;
+    margin: auto;
+    background-size: cover;
+    border-radius: 15px;
+    margin-top: 20px;
+}
+.EducationImg1{
+    background-image: url(../image/EducationImg1.jpeg);
+}
+.EducationImg2{
+    background-image: url(../image/EducationImg2.jpeg);
+    background-size: cover;
+}
+.EducationImg3{
+    background-image: url(../image/EducationImg3.jpeg);
+}
+.icon-tooth ,.icon-calendar ,.icon-doctor ,.icon-tooth2,.icon-hand ,.icon-apple ,.icon-droplet ,.icon-mask ,.icon-triangle{
+    float: left;
+    margin: 25px 0px 10px 20px;
+    font-size: 20px;
+}
+.icon-tooth ,.icon-droplet {
+    margin-left: 30px;
+}
+.icon-tooth2{
+    margin-left: 35px;
+}
+.EducationIcon a{
+   color: rgb(21, 101, 192);
+}
+.EducationIcon p{
+    margin: 25px 0px 20px 5px;
+    float: left;
+    color: rgb(30, 136, 229);
+}
+.EducationConten:hover p{
+    color: rgb(13, 71, 161);
+    transition: 1s;
+}
+.EducationTit{
+    margin: 0 30px;
+   font-size: 22px;
+   color: rgb(13, 71, 161);
+}
+.EducationConten:hover .EducationTit{
+    color:rgb(30, 136, 229);
+    transition: 1s;
+}
+.EducDescription{
+   padding: 20px 10px 30px 10px;
+   line-height: 20px;
+   color: rgb(30, 136, 229);
+}
+.read{
+    text-decoration: none;
+    font-size: 20px;
+    color: rgb(13, 71, 161);
+}
+.EducationConten::after{
+    position: absolute;
+    content: "";
+    width: 100%;
+    height: 0;
+    top: 0;
+    left: 0;
+    background-color: rgb(187, 222, 251);
+    opacity: 0;
+    border-radius: 10px;
+    z-index: -1;
+}
+.EducationConten:hover::after{
+     width: 100%;
+    height: 100%;
+    opacity: 0.5;
+    transition: 1s;
+}
+.last-section{
+    width: 100%;
+    height:400px ;
+    background-color: rgb(227, 242, 253);
+    overflow: auto;
+}
+.last-section-img{
+    width: 320px;
+    height: 250px;
+    background-image: url(../image/last\ section.jpeg);
+    background-size: cover;
+    margin: auto;
+    border-radius: 10px;
+    margin-top: 20px;
+}
+.last-section-icon {
+    width: 500px;
+    height: 100px;
+    /* background-color: rgb(255, 254, 254); */
+    margin: auto;
+}
+.last-section-icon i{
+    width: 55px;
+    height: 55px;
+    border-radius: 50%;
+    color: white;
+    font-size: 28px;
+    background-color: rgba(25, 118, 210, 0.7);
+    padding-top: 13px;
+    margin: 20px 5px 20px 0px;
+    cursor: pointer;
+}
+.last-section-icon1{
+    float: left;
+    margin-right: 5px;
+    margin-left: 62px;
+}
+.last-section-icon i:hover{
+    background-color: rgba(25, 118, 210, 1);
+}
+.last-section-tit{
+    width: 500px;
+    /* background-color: rgb(183, 183, 183); */
+    color: rgb(122, 120, 120);
+    margin: auto;
+    text-align: center;
+}
